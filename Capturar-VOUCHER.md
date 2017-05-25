@@ -14,3 +14,5 @@ if ( $paymentMethod == 'instapago' ) : ?>
 
 ?>
 ```
+
+Dentro de la carpeta del tema, debes crear una carpeta llamada woocoommerce y dentro de ella, otra carpeta llamada checkout y ahí colocar el archivo `thankyou.php` que debiste copiar previamente desde la carpeta plugins/woocommerce.
